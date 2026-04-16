@@ -65,6 +65,9 @@
 如需获取完整源码、定制开发或企业级部署支持，请联系：
 邮箱：sxq@reachyou.cn
 
+### 代码以及系统试用体验咨询：
+![微信客服](./images/kefu.jpg)
+
 ## 📸 截图预览
 ![叫号屏](./images/jhp.png)
 ![医生端](./images/ysd.png)
